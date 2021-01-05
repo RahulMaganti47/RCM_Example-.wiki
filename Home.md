@@ -1,6 +1,6 @@
 # Welcome to the RCM Example!
 
-
+[[_TOC_]]
 ### A list of helpful resources and best practices to support your journey
 
 As an investor in 100+ companies in the blockchain industry, we've compiled a collection of best practices, recommendations, and resources for our founding teams.
